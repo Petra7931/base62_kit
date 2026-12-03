@@ -1,0 +1,14 @@
+[project]
+name = "base62-kit"
+version = "0.1.0"
+description = "Converts integers and byte strings to short URL-safe Base62 IDs and back."
+requires-python = ">=3.10"
+dependencies = []
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
